@@ -10,3 +10,5 @@ tools/.i18n_fixture.json
 tools/i18n_todo.txt
 todo.txt
 package-lock.json
+
+data/
